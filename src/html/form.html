@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fuelwell-form</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__wrapper">
+        <a href="index.html" class="header__logo logo">
+          <img src="../img/logo.png" alt="" class="logo__image" width="74" height="43" />
+        </a>
+        <nav class="header__navigation navigation">
+          <ul class="navigation__list">
+            <li class="navigation__item">
+              <a href="" class="navigation__link">About</a>
+            </li>
+            <li class="navigation__item">
+              <a href="" class="navigation__link">Benefits</a>
+            </li>
+            <li class="navigation__item">
+              <a href="" class="navigation__link">Certificates</a>
+            </li>
+            <li class="navigation__item">
+              <a href="" class="navigation__link">Reviews</a>
+            </li>
+            <li class="navigation__item">
+              <a href="" class="navigation__link">Cooperation</a>
+            </li>
+            <li class="navigation__item">
+              <a href="" class="navigation__link">Contacts</a>
+            </li>
+            <li class="navigation__item">
+              <a href="form.html" class="navigation__link">Login</a>
+            </li>
+            <li class="navigation__item">
+              <a href="demo.html" class="navigation__link">Demo</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="registration">
+        <h1 class="registration__title">Регистрация</h1>
+        <form class="registration__form">
+          <div class="registration__wrapper">
+            <label class="registration__label">
+              ИМЯ* 
+              <input
+                required="true"
+                type="text"
+                placeholder="Введите ваше имя"
+                class="registration__input"
+              />
+            </label>
+            <label class="registration__label registration__label-current">
+              ДАТА РОЖДЕНИЯ*
+              <input
+                required="true"
+                type="date"
+                placeholder="Введите ваше имя"
+                class="registration__input"
+              />
+            </label>
+            <label class="registration__label">
+              ПОЛ*
+              <select name="" id="" class="registration__select">
+                <option class="registration__option">муж.</option>
+                <option class="registration__option">жен.</option>
+              </select>
+            </label>
+            <label class="registration__label registration__label-current">
+              ПАРОЛЬ*
+              <input
+                required="true"
+                type="password"
+                placeholder="Введите ваш пароль"
+                class="registration__input"
+              />
+            </label>
+
+            <label class="registration__label registration__label-current">
+              ТЕЛЕФОН*
+              <input
+                required="true"
+                type="tel"
+                placeholder="+7 (900) 123-45-67"
+                class="registration__input"
+              />
+            </label>
+            <ul class="registration__list">
+              <p class="registration__text">Удобное время связи</p>
+              <li class="registration__item">
+                <input
+                  required="true"
+                  type="checkbox"
+                  name="daytime"
+                  id=""
+                  class="registration__checkbox"
+                />
+                <span class="registration__span">Утро</span>
+              </li>
+              <li class="registration__item">
+                <input
+                  required="true"
+                  type="checkbox"
+                  name="daytime"
+                  id=""
+                  class="registration__checkbox"
+                />
+                <span class="registration__span">День</span>
+              </li>
+              <li class="registration__item">
+                <input
+                  required="true"
+                  type="checkbox"
+                  name="daytime"
+                  id=""
+                  class="registration__checkbox"
+                />
+                <span class="registration__span">Вечер</span>
+              </li>
+              <li class="registration__item">
+                <input
+                  required="true"
+                  type="checkbox"
+                  name="daytime"
+                  id=""
+                  class="registration__checkbox"
+                />
+                <span class="registration__span">Ночь</span>
+              </li>
+            </ul>
+
+            <label class="registration__label registration__label-current">
+              ПОЧТА*
+              <input
+                required="true"
+                type="email"
+                placeholder="ur_email@gmail.com"
+                class="registration__input"
+              />
+            </label>
+            <div class="button__wrapper">
+              <button type="submit" class="registration__button">Отправить</button>
+              <button type="reset" class="registration__button registration__button-current" disabled>
+                Сбросить
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__wrapper">
+        <div>
+          <a href="" class="footer__logo logo">
+            <img src="../img/logo.png" alt="" class="logo__image" />
+          </a>
+          <p class="footer__address">
+            919 North Market Street, Suite 950, Wilmington, Delaware 19801
+          </p>
+        </div>
+        <ul class="footer__list">
+          <li class="footer__item">
+            <a href="" class="footer__link">
+              <svg
+                width="47"
+                height="47"
+                viewBox="0 0 47 47"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M23.5 0C10.5233 0 0 10.5233 0 23.5C0 36.4767 10.5233 47 23.5 47C36.4767 47 47 36.4767 47 23.5C47 10.5233 36.4767 0 23.5 0ZM16.6712 35.5254H10.9479V18.3067H16.6712V35.5254ZM13.8097 15.9554H13.7724C11.8518 15.9554 10.6097 14.6334 10.6097 12.981C10.6097 11.2914 11.8898 10.0059 13.8477 10.0059C15.8056 10.0059 17.0104 11.2914 17.0477 12.981C17.0477 14.6334 15.8056 15.9554 13.8097 15.9554ZM37.3083 35.5254H31.5857V26.3138C31.5857 23.9988 30.757 22.42 28.6862 22.42C27.1052 22.42 26.1635 23.4849 25.7497 24.513C25.5984 24.8809 25.5615 25.3951 25.5615 25.9097V35.5254H19.8385C19.8385 35.5254 19.9135 19.9221 19.8385 18.3067H25.5615V20.7447C26.322 19.5714 27.6829 17.9025 30.7193 17.9025C34.4848 17.9025 37.3083 20.3635 37.3083 25.6522V35.5254Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </li>
+          <li class="footer__item">
+            <a href="" class="footer__link">
+              <svg
+                width="47"
+                height="47"
+                viewBox="0 0 47 47"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M23.5 0C10.5233 0 0 10.5233 0 23.5C0 36.4767 10.5233 47 23.5 47C36.4767 47 47 36.4767 47 23.5C47 10.5233 36.4767 0 23.5 0ZM34.2298 18.3228C34.2402 18.5541 34.2453 18.7864 34.2453 19.0199C34.2453 26.1474 28.8199 34.3665 18.8983 34.3668C15.8522 34.3668 13.0176 33.4739 10.6305 31.9439C11.0526 31.9937 11.4821 32.0185 11.9171 32.0185C14.4444 32.0185 16.7701 31.1564 18.6165 29.7096C16.2552 29.6658 14.2644 28.1063 13.5773 25.9631C13.9062 26.0262 14.2443 26.0606 14.591 26.0606C15.0834 26.0606 15.5603 25.9943 16.0135 25.8706C13.5454 25.3765 11.6862 23.1952 11.6862 20.5833C11.6862 20.5589 11.6862 20.537 11.6869 20.5145C12.4137 20.9186 13.2449 21.1617 14.1299 21.1889C12.6816 20.2226 11.7296 18.5706 11.7296 16.6991C11.7296 15.7109 11.9967 14.785 12.46 13.9879C15.1199 17.2517 19.0952 19.3982 23.5782 19.6237C23.4857 19.2286 23.438 18.8169 23.438 18.3938C23.438 15.4161 25.8537 13.0004 28.8325 13.0004C30.384 13.0004 31.7854 13.6562 32.7697 14.7047C33.9986 14.4623 35.1525 14.0134 36.1949 13.3955C35.7915 14.6545 34.9366 15.7109 33.8228 16.3789C34.914 16.2484 35.9539 15.959 36.9203 15.5294C36.1984 16.6113 35.283 17.5615 34.2298 18.3228Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </li>
+          <li class="footer__item">
+            <a href="" class="footer__link">
+              <svg
+                width="47"
+                height="47"
+                viewBox="0 0 47 47"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M23.5 0C10.5422 0 0 10.5422 0 23.5C0 36.4569 10.5422 47 23.5 47C36.4569 47 47 36.4569 47 23.5C47 10.5422 36.4588 0 23.5 0ZM29.3442 24.3273H25.521V37.9544H19.8556C19.8556 37.9544 19.8556 30.5085 19.8556 24.3273H17.1626V19.5111H19.8556V16.3959C19.8556 14.1647 20.9158 10.6785 25.573 10.6785L29.7711 10.6946V15.3698C29.7711 15.3698 27.2201 15.3698 26.7241 15.3698C26.2281 15.3698 25.5229 15.6178 25.5229 16.6817V19.512H29.8393L29.3442 24.3273Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <div class="footer__investors">
+          <p class="footer__text">For investors</p>
+          <a href="mailto:" class="footer__link">office@fuel-well.com</a>
+          <p class="footer__subheading">For B2B</p>
+          <a href="mailto:" class="footer__link">sales@fuel-well.com</a>
+        </div>
+      </div>
+      <span class="footer__private-policy">Private policy</span>
+    </footer>
+  </body>
+</html>
